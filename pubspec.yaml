@@ -1,0 +1,51 @@
+name: nutrition_ai_app
+description: ИИ приложение для составления рациона питания
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP запросы
+  dio: ^5.3.2
+  
+  # Управление состоянием
+  provider: ^6.1.1
+  
+  # Локальное хранение
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # UI компоненты
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+  
+  # Геолокация и карты
+  geolocator: ^10.1.0
+  permission_handler: ^11.1.0
+  yandex_mapkit: ^4.2.1  # Используем стабильную версию
+  
+  # Утилиты
+  intl: ^0.19.0
+  crypto: ^3.0.3
+  url_launcher: ^6.2.1
+  
+  # Иконки
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
